@@ -1,0 +1,5 @@
+{
+  "name": "Notary Register Book",
+  "description": "A comprehensive digital Notary Register Book application to securely log and manage notarial acts. It features a modern dashboard, a detailed register table with search and sort capabilities, and a user-friendly form for adding new entries, all with data persistence in the browser.",
+  "requestFramePermissions": []
+}
